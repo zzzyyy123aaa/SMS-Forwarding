@@ -1,0 +1,4 @@
+<resources>
+    <string name="last_result">最近结果　%1$s</string>
+    <string name="no_result">暂无记录</string>
+</resources>
